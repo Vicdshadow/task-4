@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHADOW LIST Clone</title>
+    <link rel="stylesheet" href="./styl.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <i
+          class="fa-solid fa-sun fa-spin"
+          style="color: #e44232; font-size: 24px; margin-right: 8px"
+        ></i>
+        <!-- Placeholder for Todoist icon -->
+        <span class="logo-text">SHADOW LIST</span>
+      </div>
+      <div class="user-profile">
+        <img
+          src="https://ui-avatars.com/api/?name=Alexis+Stark&background=FFD700&color=fff"
+          alt="User Avatar"
+          class="avatar"
+        />
+        <span class="username"
+          >Tony Stark <i class="fa-solid fa-chevron-down"></i
+        ></span>
+      </div>
+    </header>
+
+    <main>
+      <div class="main-content">
+        <div class="date-header">
+          <span id="current-date">Monday 9th February 2026</span>
+          <i
+            class="fa-solid fa-chevron-down"
+            style="font-size: 0.8rem; color: #666; cursor: pointer"
+          ></i>
+          <button id="new-task-btn" class="new-task-btn">New Task</button>
+        </div>
+
+        <div class="greeting">
+          <h2>Today, I will</h2>
+        </div>
+
+        <div id="task-list" class="task-list">
+          <!-- Tasks will be injected here by JS -->
+          <!-- Example Task Structure for reference -->
+          <!--
+                <div class="task-item">
+                    <div class="task-left">
+                        <div class="custom-checkbox">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <span class="task-text">Go to the gym</span>
+                    </div>
+                    <div class="task-actions">
+                        <i class="fa-solid fa-trash"></i>
+                        <i class="fa-solid fa-pen"></i>
+                    </div>
+                </div>
+                -->
+        </div>
+
+        <div class="footer-stats">
+          <span id="completed-count">0/5 tasks completed</span>
+          <button id="clear-list-btn" class="clear-list-btn">Clear List</button>
+        </div>
+      </div>
+    </main>
+
+    <div class="bottom-controls">
+      <button id="logout-btn" class="logout-btn">Logout of your account</button>
+    </div>
+
+    <!-- Modal for adding/editing tasks (hidden by default) -->
+    <div id="task-modal" class="modal-overlay">
+      <div class="modal-content">
+        <h3 id="modal-title">Add Task</h3>
+        <input type="text" id="task-input" placeholder="Task name" autofocus />
+        <div class="modal-actions">
+          <button id="cancel-task-btn" class="cancel-btn">Cancel</button>
+          <button id="save-task-btn" class="save-btn">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
